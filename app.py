@@ -529,5 +529,6 @@ PAGINAS = {
 }
 if __name__ == "__main__":
     st.sidebar.markdown("### 📈 Market Insights\nPrevisão de demanda por unidade")
+    st.markdown("## Avaliação Técnica Francisco Costa Carneiro")
     st.navigation(PAGINAS).run()
     st.sidebar.caption("Modelo: Ridge (log) · Teste: 2024–2025 · Fonte: analise_preditiva.ipynb")
