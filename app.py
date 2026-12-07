@@ -495,11 +495,12 @@ def pg_entregaveis():
 | **2: Atividade 2** | Comparação com o baseline e resposta sobre a suficiência | MAE/WAPE, ranking, overfitting e resposta simples (seção 5) | ✅ |
 | **2: Atividade 3** | `predicoes.csv` ordenado (maior → menor) | 216 unidades: `regional`, `unidade`, `demanda_prevista` | ✅ |
 | **2: Atividade 4** | Até 5 tópicos de conclusão | Seção 8 do notebook e página *Conclusões* | ✅ |
+| **2: Documentação** | — | `ETAPA2.md` com o registro das 4 atividades (mesmo formato do `ETAPA1.md`) | ✅ |
 | **2: Notebook** | `analise_preditiva.ipynb`: preparação, treino, avaliação, interpretação | Notebook executado, 104 células, do entendimento dos dados às previsões | ✅ |
 | **Extra** | — | Este app Streamlit, que demonstra a evolução do projeto | ➕ |
 | **Extra** | — | `README.md` com estrutura, execução e mapa de entregáveis | ➕ |
 """)
-    arquivos = ["prompts_ia.md", "ETAPA1.md", "analise_preditiva.ipynb", "predicoes.csv", "README.md"]
+    arquivos = ["prompts_ia.md", "ETAPA1.md", "ETAPA2.md", "analise_preditiva.ipynb", "predicoes.csv", "README.md"]
     cols = st.columns(len(arquivos))
     for col, nome in zip(cols, arquivos):
         caminho = A.RAIZ / nome
