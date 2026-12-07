@@ -528,6 +528,7 @@ PAGINAS = {
     "Encerramento": [st.Page(pg_entregaveis, title="Entregáveis", icon="📦", url_path="entregaveis")],
 }
 if __name__ == "__main__":
+    st.logo(str(A.RAIZ / "assets" / "logo_sesi.png"), size="large")
     st.sidebar.markdown("### 📈 Market Insights\nPrevisão de demanda por unidade")
     st.markdown("## Avaliação Técnica Francisco Costa Carneiro")
     st.navigation(PAGINAS).run()
